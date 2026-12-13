@@ -1,6 +1,6 @@
 {
   "generated_by": "blog_intel.py",
-  "last_updated": "2026-11-11 02:28:02",
+  "last_updated": "2026-11-20 10:05:06",
   "articles": [
     {
       "salary_bands": [
@@ -5335,6 +5335,187 @@
         "title": "AI Jobs in India Salary (2026): Complete Pay Guide from Fresher to 1 Crore",
         "source_url": "",
         "scraped_date": "2026-03-31"
+      }
+    },
+    {
+      "salary_bands": [
+        {
+          "role": "Data annotation contractor",
+          "experience": "fresher",
+          "min_lpa": 3,
+          "max_lpa": 3,
+          "notes": "Contractor role"
+        },
+        {
+          "role": "Senior LLM engineer",
+          "experience": "senior",
+          "min_lpa": 70,
+          "max_lpa": 70,
+          "notes": "At a product company"
+        },
+        {
+          "role": "Prompt Engineer",
+          "experience": "fresher",
+          "min_lpa": 6,
+          "max_lpa": 6,
+          "notes": "Entry level"
+        },
+        {
+          "role": "Prompt Engineer",
+          "experience": "senior",
+          "min_lpa": 40,
+          "max_lpa": 40,
+          "notes": "Senior and lead roles at product companies and MNCs"
+        },
+        {
+          "role": "MLOps Engineer",
+          "experience": "mid",
+          "min_lpa": 12,
+          "max_lpa": 35,
+          "notes": "Manages AI model infrastructure"
+        },
+        {
+          "role": "AI Product Manager",
+          "experience": "senior",
+          "min_lpa": 18,
+          "max_lpa": 55,
+          "notes": "At senior levels"
+        },
+        {
+          "role": "Junior Agentic AI Developer",
+          "experience": "junior",
+          "min_lpa": 12,
+          "max_lpa": 20,
+          "notes": "Requires strong GenAI foundation"
+        },
+        {
+          "role": "Mid-Level Agentic Systems Engineer",
+          "experience": "mid",
+          "min_lpa": 25,
+          "max_lpa": 45,
+          "notes": "Agentic AI role"
+        },
+        {
+          "role": "Senior Agentic AI Architect",
+          "experience": "senior",
+          "min_lpa": 50,
+          "max_lpa": 80,
+          "notes": "At product companies"
+        }
+      ],
+      "skills_in_demand": [
+        {
+          "skill": "Python",
+          "relevance": "core",
+          "notes": "Depth in Python makes you a scarce resource"
+        },
+        {
+          "skill": "PyTorch",
+          "relevance": "core",
+          "notes": "Essential for AI/ML depth"
+        },
+        {
+          "skill": "LLMs",
+          "relevance": "core",
+          "notes": "Generative AI and foundation models"
+        },
+        {
+          "skill": "Transformer architectures",
+          "relevance": "core",
+          "notes": "Required for GenAI and LLM engineers"
+        },
+        {
+          "skill": "RAG systems",
+          "relevance": "core",
+          "notes": "Retrieval-Augmented Generation pipeline development"
+        },
+        {
+          "skill": "LangChain",
+          "relevance": "important",
+          "notes": "Used for building LLM-powered applications"
+        },
+        {
+          "skill": "GPT",
+          "relevance": "important",
+          "notes": "Used for GenAI development"
+        },
+        {
+          "skill": "Llama",
+          "relevance": "important",
+          "notes": "Foundation model for GenAI applications"
+        },
+        {
+          "skill": "HuggingFace",
+          "relevance": "important",
+          "notes": "Used by GenAI developers"
+        },
+        {
+          "skill": "LangGraph",
+          "relevance": "important",
+          "notes": "Multi-agent orchestration framework"
+        },
+        {
+          "skill": "CrewAI",
+          "relevance": "important",
+          "notes": "Multi-agent orchestration framework"
+        },
+        {
+          "skill": "AutoGen",
+          "relevance": "important",
+          "notes": "Multi-agent orchestration framework"
+        },
+        {
+          "skill": "Vector databases",
+          "relevance": "important",
+          "notes": "Required for agentic and RAG systems"
+        }
+      ],
+      "city_patterns": [
+        {
+          "city": "Bengaluru",
+          "typical_roles": [
+            "GenAI engineers",
+            "Prompt Engineer",
+            "Mid-senior AI roles"
+          ],
+          "salary_range_lpa": "15-45 LPA"
+        },
+        {
+          "city": "Hyderabad",
+          "typical_roles": [
+            "GenAI engineers",
+            "Prompt Engineer"
+          ],
+          "salary_range_lpa": "13-35 LPA"
+        },
+        {
+          "city": "Mumbai",
+          "typical_roles": [
+            "GenAI engineers",
+            "Prompt Engineer"
+          ],
+          "salary_range_lpa": "12-38 LPA"
+        },
+        {
+          "city": "Delhi-NCR",
+          "typical_roles": [
+            "GenAI engineers"
+          ],
+          "salary_range_lpa": "10-32 LPA"
+        }
+      ],
+      "key_insights": [
+        "India's AI job demand grew over 40% year-on-year according to NASSCOM's 2024 report, with over 450,000 active listings.",
+        "Freshers in India are landing 8-12 LPA packages without prior corporate experience, though the window for underpaid-free entry is closing.",
+        "Global capability centres (GCCs) in Bengaluru and Hyderabad are aggressively hiring Indian AI talent at below-US cost but above-Indian-average salaries.",
+        "Generative AI engineers earn 20-70 LPA compared to 10-40 LPA for traditional ML engineers due to higher scarcity and immediate business impact.",
+        "Agentic AI represents the newest wave, with Senior Agentic AI Architects commanding 50-80 LPA at product companies.",
+        "Bengaluru leads in both volume and top-end salary, while Hyderabad is the fastest-growing hub backed by enterprise AI and GCC demand."
+      ],
+      "article_meta": {
+        "title": "AI Jobs in India Salary (2026): Complete Pay Guide from Fresher to 1 Crore",
+        "source_url": "",
+        "scraped_date": "2026-03-30"
       }
     }
   ]
