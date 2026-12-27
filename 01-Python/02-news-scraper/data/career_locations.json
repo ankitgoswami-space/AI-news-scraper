@@ -2,42 +2,44 @@
   "generated_from": "company_location_extractor.py",
   "locations": {
     "Bengaluru": {
-      "total": 10241,
+      "total": 10699,
       "sources": {
-        "Adzuna India": 8172,
-        "AIM": 1464,
-        "Inc42": 267,
-        "YourStory": 240,
-        "ET Tech": 53,
+        "Adzuna India": 8590,
+        "AIM": 1469,
+        "Inc42": 287,
+        "YourStory": 245,
+        "ET Tech": 57,
         "Mint": 31,
         "HN Who's Hiring": 11,
+        "RemoteOK": 6,
         "We Work Remotely": 2,
         "arXiv": 1
       }
     },
     "Hyderabad": {
-      "total": 4050,
+      "total": 4235,
       "sources": {
-        "Adzuna India": 3616,
-        "AIM": 322,
-        "YourStory": 47,
-        "Inc42": 44,
+        "Adzuna India": 3793,
+        "AIM": 324,
+        "Inc42": 48,
+        "YourStory": 48,
         "ET Tech": 12,
         "Mint": 7,
-        "HN Who's Hiring": 2
+        "HN Who's Hiring": 2,
+        "RemoteOK": 1
       }
     },
     "Remote": {
-      "total": 3613,
+      "total": 3955,
       "sources": {
         "HN Who's Hiring": 1144,
-        "Adzuna India": 928,
-        "We Work Remotely": 623,
-        "RemoteOK": 456,
-        "arXiv": 338,
-        "AIM": 32,
+        "Adzuna India": 978,
+        "We Work Remotely": 757,
+        "RemoteOK": 577,
+        "arXiv": 368,
+        "AIM": 35,
+        "Mint": 28,
         "Google Research": 26,
-        "Mint": 24,
         "YourStory": 14,
         "ET Tech": 13,
         "Inc42": 10,
@@ -45,86 +47,88 @@
       }
     },
     "Mumbai": {
-      "total": 2122,
+      "total": 2247,
       "sources": {
-        "Adzuna India": 1633,
-        "AIM": 273,
-        "Inc42": 122,
-        "YourStory": 62,
+        "Adzuna India": 1731,
+        "AIM": 275,
+        "Inc42": 133,
+        "YourStory": 70,
+        "Mint": 18,
         "ET Tech": 17,
-        "Mint": 13,
-        "arXiv": 2
-      }
-    },
-    "Chennai": {
-      "total": 1938,
-      "sources": {
-        "Adzuna India": 1581,
-        "AIM": 271,
-        "YourStory": 43,
-        "Inc42": 31,
-        "ET Tech": 4,
-        "RemoteOK": 4,
-        "Mint": 3,
-        "arXiv": 1
+        "arXiv": 2,
+        "RemoteOK": 1
       }
     },
     "Pune": {
-      "total": 1936,
+      "total": 2096,
       "sources": {
-        "Adzuna India": 1796,
+        "Adzuna India": 1950,
         "AIM": 69,
-        "Inc42": 38,
-        "YourStory": 24,
+        "Inc42": 42,
+        "YourStory": 26,
         "ET Tech": 8,
         "Mint": 1
       }
     },
-    "United Kingdom": {
-      "total": 1207,
+    "Chennai": {
+      "total": 2020,
       "sources": {
-        "Adzuna India": 247,
+        "Adzuna India": 1648,
+        "AIM": 281,
+        "YourStory": 47,
+        "Inc42": 31,
+        "ET Tech": 4,
+        "Mint": 4,
+        "RemoteOK": 4,
+        "arXiv": 1
+      }
+    },
+    "United Kingdom": {
+      "total": 1279,
+      "sources": {
+        "Adzuna India": 286,
         "HN Who's Hiring": 200,
         "AIM": 159,
-        "arXiv": 142,
-        "Hugging Face": 137,
-        "RemoteOK": 110,
-        "ET Tech": 70,
-        "Mint": 55,
+        "arXiv": 146,
+        "Hugging Face": 143,
+        "RemoteOK": 124,
+        "ET Tech": 71,
+        "Mint": 56,
         "Google Research": 28,
-        "YourStory": 22,
-        "We Work Remotely": 21,
-        "Inc42": 16
+        "YourStory": 25,
+        "We Work Remotely": 24,
+        "Inc42": 17
       }
     },
     "Delhi NCR": {
-      "total": 772,
+      "total": 837,
       "sources": {
-        "Adzuna India": 344,
-        "Inc42": 133,
-        "AIM": 115,
-        "Mint": 92,
-        "YourStory": 49,
-        "ET Tech": 24,
+        "Adzuna India": 369,
+        "Inc42": 148,
+        "AIM": 116,
+        "Mint": 104,
+        "YourStory": 53,
+        "ET Tech": 31,
         "HN Who's Hiring": 6,
         "arXiv": 5,
-        "Google Research": 4
+        "Google Research": 4,
+        "We Work Remotely": 1
       }
     },
     "Gurgaon": {
-      "total": 665,
+      "total": 718,
       "sources": {
-        "Adzuna India": 604,
+        "Adzuna India": 654,
         "AIM": 20,
-        "Inc42": 16,
+        "Inc42": 19,
         "YourStory": 16,
         "ET Tech": 9
       }
     },
     "Noida": {
-      "total": 664,
+      "total": 685,
       "sources": {
-        "Adzuna India": 600,
+        "Adzuna India": 621,
         "AIM": 40,
         "Inc42": 13,
         "YourStory": 7,
@@ -133,34 +137,34 @@
       }
     },
     "United States": {
-      "total": 629,
+      "total": 677,
       "sources": {
-        "Adzuna India": 104,
-        "arXiv": 92,
+        "Adzuna India": 110,
+        "RemoteOK": 104,
+        "arXiv": 95,
+        "We Work Remotely": 95,
         "AIM": 85,
-        "We Work Remotely": 81,
-        "RemoteOK": 80,
         "ET Tech": 72,
         "HN Who's Hiring": 68,
-        "Mint": 19,
+        "Mint": 20,
         "YourStory": 17,
         "Google Research": 9,
         "Hugging Face": 2
       }
     },
     "Ahmedabad": {
-      "total": 313,
+      "total": 324,
       "sources": {
-        "Adzuna India": 276,
-        "AIM": 23,
+        "Adzuna India": 285,
+        "AIM": 24,
         "Inc42": 11,
-        "YourStory": 3
+        "YourStory": 4
       }
     },
     "Kolkata": {
-      "total": 227,
+      "total": 237,
       "sources": {
-        "Adzuna India": 195,
+        "Adzuna India": 205,
         "AIM": 16,
         "Inc42": 13,
         "YourStory": 1,
@@ -169,45 +173,46 @@
       }
     },
     "Coimbatore": {
-      "total": 187,
+      "total": 194,
       "sources": {
-        "Adzuna India": 164,
+        "Adzuna India": 169,
         "AIM": 17,
-        "YourStory": 4,
+        "YourStory": 6,
         "ET Tech": 2
       }
     },
     "Jaipur": {
-      "total": 138,
+      "total": 145,
       "sources": {
-        "Adzuna India": 96,
+        "Adzuna India": 97,
         "AIM": 21,
-        "Inc42": 15,
-        "YourStory": 6
+        "Inc42": 18,
+        "YourStory": 8,
+        "Mint": 1
       }
     },
     "Indore": {
-      "total": 87,
+      "total": 88,
       "sources": {
-        "Adzuna India": 80,
+        "Adzuna India": 81,
         "AIM": 4,
         "Inc42": 2,
         "YourStory": 1
       }
     },
     "Kochi": {
-      "total": 64,
+      "total": 65,
       "sources": {
         "Adzuna India": 55,
-        "AIM": 7,
+        "AIM": 8,
         "Inc42": 1,
         "YourStory": 1
       }
     },
     "Trivandrum": {
-      "total": 57,
+      "total": 61,
       "sources": {
-        "Adzuna India": 54,
+        "Adzuna India": 58,
         "AIM": 2,
         "ET Tech": 1
       }
