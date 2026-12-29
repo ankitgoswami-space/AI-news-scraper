@@ -2,30 +2,30 @@
   "generated_from": "company_location_extractor.py",
   "companies": {
     "Google": {
-      "total": 7139,
+      "total": 7190,
       "sources": {
-        "AIM": 2566,
+        "AIM": 2570,
         "Google Research": 1230,
         "arXiv": 903,
-        "Adzuna India": 779,
-        "ET Tech": 536,
-        "Hugging Face": 415,
-        "Mint": 237,
-        "YourStory": 189,
+        "Adzuna India": 782,
+        "ET Tech": 559,
+        "Hugging Face": 419,
+        "Mint": 249,
+        "YourStory": 192,
         "Inc42": 101,
-        "RemoteOK": 86,
+        "RemoteOK": 87,
         "HN Who's Hiring": 81,
-        "We Work Remotely": 16
+        "We Work Remotely": 17
       }
     },
     "Anthropic": {
-      "total": 4881,
+      "total": 4946,
       "sources": {
-        "AIM": 2299,
+        "AIM": 2331,
         "arXiv": 1272,
         "ET Tech": 766,
-        "Adzuna India": 118,
-        "Mint": 106,
+        "Mint": 135,
+        "Adzuna India": 122,
         "Inc42": 72,
         "HN Who's Hiring": 72,
         "Hugging Face": 57,
@@ -36,28 +36,28 @@
       }
     },
     "Amazon / AWS": {
-      "total": 3980,
+      "total": 4012,
       "sources": {
-        "Adzuna India": 2530,
+        "Adzuna India": 2555,
         "AIM": 398,
         "ET Tech": 194,
-        "Mint": 144,
+        "Mint": 145,
         "arXiv": 142,
         "HN Who's Hiring": 134,
         "RemoteOK": 125,
-        "Inc42": 114,
-        "We Work Remotely": 108,
-        "YourStory": 76,
+        "Inc42": 115,
+        "We Work Remotely": 110,
+        "YourStory": 79,
         "Hugging Face": 11,
         "Google Research": 4
       }
     },
     "NVIDIA": {
-      "total": 3353,
+      "total": 3387,
       "sources": {
-        "AIM": 1140,
-        "ET Tech": 715,
-        "Hugging Face": 662,
+        "AIM": 1165,
+        "ET Tech": 716,
+        "Hugging Face": 670,
         "arXiv": 404,
         "RemoteOK": 132,
         "Mint": 88,
@@ -70,16 +70,16 @@
       }
     },
     "Meta": {
-      "total": 3287,
+      "total": 3334,
       "sources": {
         "arXiv": 1313,
-        "Hugging Face": 973,
+        "Hugging Face": 981,
         "ET Tech": 254,
         "Mint": 214,
         "AIM": 207,
-        "Adzuna India": 136,
-        "Inc42": 82,
-        "YourStory": 63,
+        "Adzuna India": 137,
+        "Inc42": 118,
+        "YourStory": 65,
         "RemoteOK": 27,
         "HN Who's Hiring": 8,
         "We Work Remotely": 6,
@@ -87,14 +87,14 @@
       }
     },
     "OpenAI": {
-      "total": 2965,
+      "total": 2971,
       "sources": {
-        "AIM": 1805,
+        "AIM": 1809,
         "ET Tech": 511,
         "arXiv": 200,
         "Inc42": 115,
-        "Adzuna India": 103,
-        "Mint": 100,
+        "Adzuna India": 104,
+        "Mint": 101,
         "Hugging Face": 70,
         "YourStory": 23,
         "HN Who's Hiring": 18,
@@ -104,10 +104,10 @@
       }
     },
     "Oracle": {
-      "total": 2453,
+      "total": 2461,
       "sources": {
         "arXiv": 1580,
-        "Adzuna India": 380,
+        "Adzuna India": 388,
         "AIM": 342,
         "ET Tech": 81,
         "RemoteOK": 22,
@@ -120,25 +120,25 @@
       }
     },
     "Microsoft": {
-      "total": 2380,
+      "total": 2398,
       "sources": {
-        "Adzuna India": 1060,
+        "Adzuna India": 1073,
         "AIM": 650,
         "ET Tech": 265,
         "RemoteOK": 116,
-        "Mint": 90,
-        "Hugging Face": 61,
+        "Mint": 92,
+        "Hugging Face": 62,
         "arXiv": 50,
-        "YourStory": 34,
+        "YourStory": 36,
         "Inc42": 23,
         "We Work Remotely": 16,
         "HN Who's Hiring": 15
       }
     },
     "Accenture": {
-      "total": 2315,
+      "total": 2320,
       "sources": {
-        "Adzuna India": 2090,
+        "Adzuna India": 2095,
         "AIM": 205,
         "ET Tech": 7,
         "YourStory": 6,
@@ -147,15 +147,15 @@
       }
     },
     "Apple": {
-      "total": 1662,
+      "total": 1669,
       "sources": {
         "Mint": 667,
         "ET Tech": 321,
-        "AIM": 236,
+        "AIM": 240,
         "Inc42": 122,
         "Hugging Face": 104,
         "arXiv": 102,
-        "YourStory": 56,
+        "YourStory": 59,
         "Adzuna India": 36,
         "HN Who's Hiring": 10,
         "RemoteOK": 5,
@@ -164,9 +164,9 @@
       }
     },
     "IBM": {
-      "total": 1151,
+      "total": 1166,
       "sources": {
-        "Adzuna India": 585,
+        "Adzuna India": 600,
         "AIM": 431,
         "arXiv": 63,
         "Hugging Face": 28,
@@ -179,36 +179,37 @@
       }
     },
     "Databricks": {
-      "total": 934,
+      "total": 962,
       "sources": {
-        "Adzuna India": 705,
+        "Adzuna India": 730,
         "AIM": 162,
-        "We Work Remotely": 37,
+        "We Work Remotely": 38,
         "RemoteOK": 23,
         "HN Who's Hiring": 5,
+        "Hugging Face": 2,
         "ET Tech": 1,
         "arXiv": 1
       }
     },
     "Infosys": {
-      "total": 735,
+      "total": 741,
       "sources": {
-        "Adzuna India": 361,
+        "Adzuna India": 363,
         "AIM": 272,
         "ET Tech": 70,
-        "YourStory": 22,
+        "YourStory": 26,
         "Inc42": 8,
         "Mint": 1,
         "arXiv": 1
       }
     },
     "Salesforce": {
-      "total": 701,
+      "total": 718,
       "sources": {
-        "Adzuna India": 349,
+        "Adzuna India": 354,
         "AIM": 166,
+        "RemoteOK": 82,
         "We Work Remotely": 72,
-        "RemoteOK": 70,
         "arXiv": 12,
         "ET Tech": 11,
         "Hugging Face": 6,
@@ -219,9 +220,9 @@
       }
     },
     "SAP": {
-      "total": 656,
+      "total": 660,
       "sources": {
-        "Adzuna India": 442,
+        "Adzuna India": 446,
         "AIM": 108,
         "We Work Remotely": 36,
         "arXiv": 23,
@@ -234,23 +235,23 @@
       }
     },
     "Mistral AI": {
-      "total": 611,
+      "total": 621,
       "sources": {
-        "Hugging Face": 226,
+        "Hugging Face": 227,
         "arXiv": 223,
         "AIM": 123,
+        "ET Tech": 18,
         "Mint": 14,
         "Adzuna India": 11,
-        "ET Tech": 9,
         "Google Research": 3,
         "HN Who's Hiring": 1,
         "RemoteOK": 1
       }
     },
     "Snowflake": {
-      "total": 568,
+      "total": 575,
       "sources": {
-        "Adzuna India": 396,
+        "Adzuna India": 403,
         "AIM": 120,
         "HN Who's Hiring": 14,
         "RemoteOK": 10,
@@ -262,11 +263,11 @@
       }
     },
     "TCS": {
-      "total": 527,
+      "total": 530,
       "sources": {
         "AIM": 445,
         "ET Tech": 43,
-        "YourStory": 18,
+        "YourStory": 21,
         "arXiv": 12,
         "Inc42": 5,
         "Hugging Face": 2,
@@ -302,13 +303,13 @@
       }
     },
     "Cognizant": {
-      "total": 430,
+      "total": 431,
       "sources": {
         "AIM": 190,
         "Adzuna India": 189,
         "ET Tech": 31,
         "Inc42": 12,
-        "YourStory": 8
+        "YourStory": 9
       }
     },
     "HCLTech": {
@@ -320,6 +321,20 @@
         "Adzuna India": 8,
         "Inc42": 5,
         "Mint": 2
+      }
+    },
+    "Qualcomm": {
+      "total": 347,
+      "sources": {
+        "ET Tech": 120,
+        "Adzuna India": 100,
+        "AIM": 50,
+        "Mint": 30,
+        "Inc42": 17,
+        "arXiv": 17,
+        "HN Who's Hiring": 8,
+        "YourStory": 4,
+        "Hugging Face": 1
       }
     },
     "Intel": {
@@ -338,25 +353,11 @@
         "Google Research": 1
       }
     },
-    "Qualcomm": {
-      "total": 342,
-      "sources": {
-        "ET Tech": 120,
-        "Adzuna India": 100,
-        "AIM": 50,
-        "Mint": 25,
-        "Inc42": 17,
-        "arXiv": 17,
-        "HN Who's Hiring": 8,
-        "YourStory": 4,
-        "Hugging Face": 1
-      }
-    },
     "Wipro": {
-      "total": 300,
+      "total": 306,
       "sources": {
         "AIM": 149,
-        "Adzuna India": 88,
+        "Adzuna India": 94,
         "ET Tech": 33,
         "Inc42": 16,
         "YourStory": 5,
@@ -401,9 +402,9 @@
       }
     },
     "Capgemini": {
-      "total": 132,
+      "total": 134,
       "sources": {
-        "Adzuna India": 99,
+        "Adzuna India": 101,
         "AIM": 15,
         "RemoteOK": 10,
         "Mint": 3,
@@ -433,11 +434,11 @@
       }
     },
     "Neysa": {
-      "total": 85,
+      "total": 87,
       "sources": {
         "Adzuna India": 53,
         "AIM": 18,
-        "Inc42": 13,
+        "Inc42": 15,
         "YourStory": 1
       }
     },
