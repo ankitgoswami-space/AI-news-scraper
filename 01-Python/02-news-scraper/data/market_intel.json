@@ -1,6 +1,6 @@
 {
   "generated_by": "blog_intel.py",
-  "last_updated": "2026-12-29 02:21:28",
+  "last_updated": "2026-12-30 07:44:18",
   "articles": [
     {
       "salary_bands": [
@@ -6611,6 +6611,212 @@
         "Remote work enables senior AI engineers in Tier-2 cities to earn 60-80 LPA equivalent while enjoying lower living costs.",
         "Agentic AI is emerging as the next high-paying wave, with senior architects commanding 50-80 LPA.",
         "Gartner predicted that four out of five engineers will need to upskill by 2027 to stay relevant in GenAI-shaped roles."
+      ],
+      "article_meta": {
+        "title": "AI Jobs in India Salary (2026): Complete Pay Guide from Fresher to 1 Crore",
+        "source_url": "",
+        "scraped_date": "2026-03-30"
+      }
+    },
+    {
+      "salary_bands": [
+        {
+          "role": "data annotation contractor",
+          "experience": "fresher",
+          "min_lpa": 3,
+          "max_lpa": 3,
+          "notes": "Low end of the AI job spectrum"
+        },
+        {
+          "role": "senior LLM engineer",
+          "experience": "senior",
+          "min_lpa": null,
+          "max_lpa": 70,
+          "notes": "At a product company"
+        },
+        {
+          "role": "Generative AI Engineer",
+          "experience": "senior",
+          "min_lpa": 20,
+          "max_lpa": 70,
+          "notes": "Commands same salary bands as LLM Engineers"
+        },
+        {
+          "role": "LLM Engineer",
+          "experience": "senior",
+          "min_lpa": 20,
+          "max_lpa": 70,
+          "notes": "Commands same salary bands as GenAI Engineers"
+        },
+        {
+          "role": "traditional ML engineer",
+          "experience": "mid",
+          "min_lpa": 10,
+          "max_lpa": 40,
+          "notes": "Generative AI pays a premium over traditional ML"
+        },
+        {
+          "role": "MLOps Engineer",
+          "experience": "mid",
+          "min_lpa": 12,
+          "max_lpa": 35,
+          "notes": "Managing AI model infrastructure"
+        },
+        {
+          "role": "AI Product Manager",
+          "experience": "senior",
+          "min_lpa": 18,
+          "max_lpa": 55,
+          "notes": "Bridges AI capability with business strategy at senior levels"
+        },
+        {
+          "role": "Prompt Engineer",
+          "experience": "fresher",
+          "min_lpa": 6,
+          "max_lpa": null,
+          "notes": "Entry level prompt engineering"
+        },
+        {
+          "role": "Prompt Engineer",
+          "experience": "senior",
+          "min_lpa": null,
+          "max_lpa": 40,
+          "notes": "Senior and lead roles at product companies and MNCs"
+        },
+        {
+          "role": "Junior Agentic AI Developer",
+          "experience": "junior",
+          "min_lpa": 12,
+          "max_lpa": 20,
+          "notes": "Requires strong GenAI foundation"
+        },
+        {
+          "role": "Mid-Level Agentic Systems Engineer",
+          "experience": "mid",
+          "min_lpa": 25,
+          "max_lpa": 45,
+          "notes": "Early-stage estimates for agentic AI roles"
+        },
+        {
+          "role": "Senior Agentic AI Architect",
+          "experience": "senior",
+          "min_lpa": 50,
+          "max_lpa": 80,
+          "notes": "At product companies"
+        }
+      ],
+      "skills_in_demand": [
+        {
+          "skill": "Python",
+          "relevance": "core",
+          "notes": "Depth in Python is highlighted as scarce and valuable"
+        },
+        {
+          "skill": "PyTorch",
+          "relevance": "core",
+          "notes": "Essential deep learning framework skill"
+        },
+        {
+          "skill": "LLMs",
+          "relevance": "core",
+          "notes": "Core requirement for generative and agentic AI roles"
+        },
+        {
+          "skill": "RAG",
+          "relevance": "core",
+          "notes": "Required for LLM systems and Applied AI Engineering"
+        },
+        {
+          "skill": "LangChain",
+          "relevance": "important",
+          "notes": "Used for building LLM-powered applications"
+        },
+        {
+          "skill": "transformer architectures",
+          "relevance": "core",
+          "notes": "Required for GenAI and LLM engineering roles"
+        },
+        {
+          "skill": "GPT",
+          "relevance": "important",
+          "notes": "Used by GenAI Developers"
+        },
+        {
+          "skill": "Llama",
+          "relevance": "important",
+          "notes": "Used by GenAI Developers"
+        },
+        {
+          "skill": "HuggingFace",
+          "relevance": "important",
+          "notes": "Used in GenAI application development"
+        },
+        {
+          "skill": "LangGraph",
+          "relevance": "core",
+          "notes": "Multi-agent orchestration framework for Agentic AI"
+        },
+        {
+          "skill": "CrewAI",
+          "relevance": "important",
+          "notes": "Multi-agent orchestration framework"
+        },
+        {
+          "skill": "AutoGen",
+          "relevance": "important",
+          "notes": "Multi-agent orchestration framework"
+        },
+        {
+          "skill": "vector databases",
+          "relevance": "important",
+          "notes": "Required for agentic systems and advanced retrieval"
+        }
+      ],
+      "city_patterns": [
+        {
+          "city": "Bengaluru",
+          "typical_roles": [
+            "GenAI Engineer",
+            "AI Startup Roles",
+            "Prompt Engineer"
+          ],
+          "salary_range_lpa": "15-45 LPA"
+        },
+        {
+          "city": "Hyderabad",
+          "typical_roles": [
+            "Enterprise AI Developer",
+            "GCC AI Roles"
+          ],
+          "salary_range_lpa": "13-35 LPA"
+        },
+        {
+          "city": "Mumbai",
+          "typical_roles": [
+            "FinTech AI Engineer",
+            "Retail AI Engineer",
+            "Prompt Engineer"
+          ],
+          "salary_range_lpa": "12-38 LPA"
+        },
+        {
+          "city": "Delhi-NCR",
+          "typical_roles": [
+            "Startup AI Developer",
+            "Enterprise AI Engineer"
+          ],
+          "salary_range_lpa": "10-32 LPA"
+        }
+      ],
+      "key_insights": [
+        "India's AI job demand grew over 40% year-on-year with over 450,000 AI job listings currently on major platforms.",
+        "Freshers in India are landing 8-12 LPA packages without prior corporate experience due to a severe supply-demand mismatch.",
+        "Generative AI and LLM engineers command significantly higher pay (20-70 LPA) compared to traditional ML engineers (10-40 LPA).",
+        "Global Capability Centres (GCCs) in Bengaluru and Hyderabad are major drivers of high-paying Indian AI roles.",
+        "Agentic AI represents the emerging wave after GenAI, with senior architect roles reaching 50-80 LPA at product companies.",
+        "Standalone prompt engineering roles have limited salary ceilings unless combined with Python, RAG system design, and coding skills.",
+        "By 2026, India is projected to host over 1 million active AI and ML job roles, with 15-20% year-on-year salary growth.",
+        "Remote work allows engineers in Tier-2 Indian cities to earn global-equivalent salaries while enjoying a lower cost of living."
       ],
       "article_meta": {
         "title": "AI Jobs in India Salary (2026): Complete Pay Guide from Fresher to 1 Crore",
